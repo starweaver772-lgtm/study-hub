@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Collaboration Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Student Collaboration Platform</h1>
+<nav>
+<a href="#groups">Study Groups</a>
+<a href="#notes">Notes</a>
+<a href="#chat">Chat</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Collaborate With Students</h2>
+<p>Join study groups, share notes and discuss topics.</p>
+<button>Get Started</button>
+</section>
+
+<section id="groups">
+<h2>Study Groups</h2>
+
+<div class="group-container">
+
+<div class="group">
+<h3>Digital Image Processing</h3>
+<p>12 Members</p>
+<button>Join</button>
+</div>
+
+<div class="group">
+<h3>Web Development</h3>
+<p>20 Members</p>
+<button>Join</button>
+</div>
+
+<div class="group">
+<h3>Artificial Intelligence</h3>
+<p>15 Members</p>
+<button>Join</button>
+</div>
+
+</div>
+</section>
+
+<section id="notes">
+<h2>Shared Notes</h2>
+
+<ul>
+<li>DIP Lecture Notes <button>Download</button></li>
+<li>Web Development Guide <button>Download</button></li>
+<li>AI Basics <button>Download</button></li>
+</ul>
+
+</section>
+
+<section id="chat">
+<h2>Study Chat</h2>
+
+<div class="chat-box" id="chatBox">
+<p class="msg">Ali: Hello everyone!</p>
+<p class="msg">Sara: Anyone studying DIP?</p>
+</div>
+
+<input type="text" id="messageInput" placeholder="Type message...">
+<button onclick="sendMessage()">Send</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
